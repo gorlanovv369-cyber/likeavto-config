@@ -55,28 +55,32 @@
         "filename": "RuStore-mobile-1.114.0.3.apk",
         "type": "apk",
         "size_mb": 56,
-        "gdrive_file_id": "12g_svtf1UrhB8Tt_ZPBq-CG0hUthVfBp"
+        "gdrive_file_id": "12g_svtf1UrhB8Tt_ZPBq-CG0hUthVfBp",
+        "url": "https://github.com/gorlanovv369-cyber/likeavto-config/releases/download/rf-pack-v1/RuStore-mobile-1.114.0.3.apk"
       },
       {
         "name": "Яндекс Клавиатура",
         "filename": "ru.yandex.androidkeyboard_31292000_rs.apk",
         "type": "apk",
         "size_mb": 89,
-        "gdrive_file_id": "1DCOZz5u3kbiMBZlXolbRlvTJCSozOq6Y"
+        "gdrive_file_id": "1DCOZz5u3kbiMBZlXolbRlvTJCSozOq6Y",
+        "url": "https://github.com/gorlanovv369-cyber/likeavto-config/releases/download/rf-pack-v1/ru.yandex.androidkeyboard_31292000_rs.apk"
       },
       {
         "name": "Яндекс Навигатор",
         "filename": "ru.yandex.yandexnavi_739745010_rs.apk",
         "type": "apk",
         "size_mb": 400,
-        "gdrive_file_id": "1QQ7kQWoMXYN-CDg1nKrayJ7bDbxBG7Vn"
+        "gdrive_file_id": "1QQ7kQWoMXYN-CDg1nKrayJ7bDbxBG7Vn",
+        "url": "https://github.com/gorlanovv369-cyber/likeavto-config/releases/download/rf-pack-v1/ru.yandex.yandexnavi_739745010_rs.apk"
       },
       {
         "name": "Яндекс с Алисой",
         "filename": "com.yandex.searchapp_261101063.xapk",
         "type": "xapk",
         "size_mb": 160,
-        "gdrive_file_id": "1TYmoSIllM_ncz9j5_88J8zEJ1pKGKuPy"
+        "gdrive_file_id": "1TYmoSIllM_ncz9j5_88J8zEJ1pKGKuPy",
+        "url": "https://github.com/gorlanovv369-cyber/likeavto-config/releases/download/rf-pack-v1/com.yandex.searchapp_261101063.xapk"
       }
     ]
   }
