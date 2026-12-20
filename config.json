@@ -55,11 +55,11 @@
   },
   "updates": {
     "likeavto_pro": {
-      "latest_version_code": 18144,
-      "latest_version_name": "18.144",
-      "apk_url": "https://gorlanovv369--likeavto-integrity-guard-web-app.us-east.modal.run/api/download/LikeAvtoPRO_v18.144.apk",
-      "sha256": "ae584d6f9bc7b0e88590983e72bf0319d234af25d989226ecec7286160274b75",
-      "changelog": "Доработка автообновления: проверка SHA-256, докачка Range с паузой, строгая проверка хоста Modal для LA2-, автооткрытие установщика после выдачи разрешения и проверка раз в час.",
+      "latest_version_code": 18147,
+      "latest_version_name": "18.147",
+      "apk_url": "https://gorlanovv369--likeavto-integrity-guard-web-app.us-east.modal.run/api/download/LikeAvtoPRO_v18.147.apk",
+      "sha256": "ba910461fa3908b3530c250c9ff3ac94ce8c0a73ff2dcec4109fc3e3f10e39eb",
+      "changelog": "Исправлена расшифровка payload.lxp в проверке РФ-пакета и улучшено пробуждение переводчика после сна ГУ.",
       "force_update": false
     }
   }
