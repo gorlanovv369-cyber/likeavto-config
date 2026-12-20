@@ -1,0 +1,66 @@
+{
+  "global": {
+    "maintenance": false,
+    "announcement": "Обновление базы Haval доступно в разделе прошивок"
+  },
+  "devices": {
+    "LA-1A2B-3C4D": {
+      "active": true,
+      "city": "Саратов",
+      "manager": "Иван",
+      "block_reason": ""
+    }
+  },
+  "gu_apps_pack": {
+    "version": "1.0",
+    "title": "Базовый пакет адаптации ГУ",
+    "apps": [
+      {
+        "name": "RuStore",
+        "filename": "RuStore-mobile-1.114.0.3.apk",
+        "type": "apk",
+        "size_mb": 56,
+        "gdrive_file_id": "12g_svtf1UrhB8Tt_ZPBq-CG0hUthVfBp",
+        "url": "https://github.com/gorlanovv369-cyber/likeavto-config/releases/download/rf-pack-v1/RuStore-mobile-1.114.0.3.apk",
+        "sha256": "8b142e9cec01f9e6db8eee61b65ec81f36e3f156f676b8d4cf2d4c36da3a4e7b"
+      },
+      {
+        "name": "Яндекс Клавиатура",
+        "filename": "ru.yandex.androidkeyboard_31292000_rs.apk",
+        "type": "apk",
+        "size_mb": 89,
+        "gdrive_file_id": "1DCOZz5u3kbiMBZlXolbRlvTJCSozOq6Y",
+        "url": "https://github.com/gorlanovv369-cyber/likeavto-config/releases/download/rf-pack-v1/ru.yandex.androidkeyboard_31292000_rs.apk",
+        "sha256": "29a15734bcfd0de9f0b55a67b233d7082777b40e42d405302090def785b6bc68"
+      },
+      {
+        "name": "Яндекс Навигатор",
+        "filename": "ru.yandex.yandexnavi_739745010_rs.apk",
+        "type": "apk",
+        "size_mb": 400,
+        "gdrive_file_id": "1QQ7kQWoMXYN-CDg1nKrayJ7bDbxBG7Vn",
+        "url": "https://github.com/gorlanovv369-cyber/likeavto-config/releases/download/rf-pack-v1/ru.yandex.yandexnavi_739745010_rs.apk",
+        "sha256": "850e051a7ffed86b095b95dd372d76b53fd93fcaf63baabde8583c85c29e59b9"
+      },
+      {
+        "name": "Яндекс с Алисой",
+        "filename": "com.yandex.searchapp_261101063.xapk",
+        "type": "xapk",
+        "size_mb": 160,
+        "gdrive_file_id": "1TYmoSIllM_ncz9j5_88J8zEJ1pKGKuPy",
+        "url": "https://github.com/gorlanovv369-cyber/likeavto-config/releases/download/rf-pack-v1/com.yandex.searchapp_261101063.xapk",
+        "sha256": "78ba1024de3b4c41b1b9350d645fd47347411f835b71fc0574ff07988822f7fb"
+      }
+    ]
+  },
+  "updates": {
+    "likeavto_pro": {
+      "latest_version_code": 18144,
+      "latest_version_name": "18.144",
+      "apk_url": "https://gorlanovv369--likeavto-integrity-guard-web-app.us-east.modal.run/api/download/LikeAvtoPRO_v18.144.apk",
+      "sha256": "ae584d6f9bc7b0e88590983e72bf0319d234af25d989226ecec7286160274b75",
+      "changelog": "Доработка автообновления: проверка SHA-256, докачка Range с паузой, строгая проверка хоста Modal для LA2-, автооткрытие установщика после выдачи разрешения и проверка раз в час.",
+      "force_update": false
+    }
+  }
+}
