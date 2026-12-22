@@ -55,11 +55,11 @@
   },
   "updates": {
     "likeavto_pro": {
-      "latest_version_code": 18147,
-      "latest_version_name": "18.147",
-      "apk_url": "https://gorlanovv369--likeavto-integrity-guard-web-app.us-east.modal.run/api/download/LikeAvtoPRO_v18.147.apk",
-      "sha256": "ba910461fa3908b3530c250c9ff3ac94ce8c0a73ff2dcec4109fc3e3f10e39eb",
-      "changelog": "Исправлена расшифровка payload.lxp в проверке РФ-пакета и улучшено пробуждение переводчика после сна ГУ.",
+      "latest_version_code": 18157,
+      "latest_version_name": "18.157",
+      "apk_url": "https://gorlanovv369--likeavto-integrity-guard-web-app.us-east.modal.run/api/download/LikeAvtoPRO_v18.157.apk",
+      "sha256": "df8e36012861827b1f93b90d190c44d02086c953c0c780405c11b314d21b39fc",
+      "changelog": "Автовыдача WRITE_SECURE_SETTINGS при установке по ADB, самовосстановление службы в SetupActivity, правки отображения лаунчера и словаря.",
       "force_update": false
     }
   }
