@@ -3,14 +3,7 @@
     "maintenance": false,
     "announcement": "Обновление базы Haval доступно в разделе прошивок"
   },
-  "devices": {
-    "LA-1A2B-3C4D": {
-      "active": true,
-      "city": "Саратов",
-      "manager": "Иван",
-      "block_reason": ""
-    }
-  },
+  "devices": {},
   "gu_apps_pack": {
     "version": "1.0",
     "title": "Базовый пакет адаптации ГУ",
