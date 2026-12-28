@@ -48,11 +48,11 @@
   },
   "updates": {
     "likeavto_pro": {
-      "latest_version_code": 18157,
-      "latest_version_name": "18.157",
-      "apk_url": "https://gorlanovv369--likeavto-integrity-guard-web-app.us-east.modal.run/api/download/LikeAvtoPRO_v18.157.apk",
-      "sha256": "df8e36012861827b1f93b90d190c44d02086c953c0c780405c11b314d21b39fc",
-      "changelog": "Автовыдача WRITE_SECURE_SETTINGS при установке по ADB, самовосстановление службы в SetupActivity, правки отображения лаунчера и словаря.",
+      "latest_version_code": 18179,
+      "latest_version_name": "18.179",
+      "apk_url": "https://gorlanovv369--likeavto-integrity-guard-web-app.us-east.modal.run/api/download/LikeAvtoPRO_v18.179.apk",
+      "sha256": "a9461a4febb3393801911c36e1e0fb6dfe6e74b589e07aa922480a3849e3640f",
+      "changelog": "Усилена проверка обновлений (обязательный SHA-256 и сверка подписи APK), потоковая расшифровка переводчика (меньше расход памяти).",
       "force_update": false
     }
   }
